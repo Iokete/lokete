@@ -289,8 +289,9 @@ Collection of different blogs posts, links, websites and other resources I have 
 - https://lyra.horse/blog/2024/05/exploiting-v8-at-openecsc/
 - https://www.jaybosamiya.com/blog/2019/01/02/krautflare/
 - https://www.willsroot.io/2021/04/turboflan-picoctf-2021-writeup-v8.html
-
-(courtesy of an user called Quixel in pwn.college discord)
+- https://github.com/m1ghtym0/browser-pwn
+- https://connormcgarr.github.io/type-confusion-part-1/
+- https://mwlik.github.io/2025-05-15-browser-exploitation-primer/
 
 </details>
 
