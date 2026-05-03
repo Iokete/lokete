@@ -292,6 +292,7 @@ Collection of different blogs posts, links, websites and other resources I have 
 - https://github.com/m1ghtym0/browser-pwn
 - https://connormcgarr.github.io/type-confusion-part-1/
 - https://mwlik.github.io/2025-05-15-browser-exploitation-primer/
+- https://blog.csdn.net/qq_45323960/article/details/130124693
 
 </details>
 
