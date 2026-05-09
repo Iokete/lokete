@@ -309,6 +309,20 @@ MAC, Sandboxing userland, lldb usage, remote kernel panic dump, kdk and lldb to 
 - https://gist.github.com/0xdevalias/256a8018473839695e8684e37da92c25
 - https://www.youtube.com/watch?v=jqrw-VpYekY
 - [A step-by-step guide to writing an iOS kernel exploit](https://alfiecg.uk/2024/09/24/Kernel-exploit.html)
+- https://thecyberwire.com/events/docs/IanBeer_JSS_Slides.pdf
+- https://googleprojectzero.blogspot.com/2017/04/exception-oriented-exploitation-on-ios.html
+- https://googleprojectzero.blogspot.com/2019/04/splitting-atoms-in-xnu.html
+- https://saelo.github.io/presentations/poc_18_macos_ipc_mitm.pdf
+- https://troopers.de/downloads/troopers24/TR24_FuzzingAtMachSpeed_LB9PJT.pdf
+- https://archive.nullcon.net/website/archives/pdf/goa-2020/XNU%20heap%20exploitation%3A%20From%20kernel%20bug%20to%20kernel%20control%20by%20Tihmstar.pdf
+- https://github.com/Karmaz95/Snake_Apple
+- https://blog.siguza.net/v0rtex/
+- https://www.mikeash.com/pyblog/friday-qa-2013-01-11-mach-exception-handlers.html
+- https://robert.sesek.com/2023/6/mach_vouchers.html
+- https://ulexec.github.io/post/2022-12-01-xnu_ipc/
+- https://swiftpackageindex.com/nmggithub/Kass
+- https://book.hacktricks.xyz/macos-hardening/macos-security-and-privilege-escalation/macos-proces-abuse/macos-ipc-inter-process-communication#mach-messaging-via-ports
+- https://github.com/yo-yo-yo-jbo/macos_mach_ports
 	
 </details>
 
