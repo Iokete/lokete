@@ -2,7 +2,6 @@
 
 - RE & Linux Exploiting
 - Cybersecurity Engineering
-- Currently learning XNU, macOS security internals.
 
 All the writeups posted here are at [lokete.net](https://lokete.net)
 
